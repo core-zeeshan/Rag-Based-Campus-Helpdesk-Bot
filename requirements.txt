@@ -1,0 +1,9 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+python-dotenv==1.0.1
+pypdf==5.1.0
+pymupdf==1.24.14
+chromadb==0.5.23
+groq==0.13.1
+posthog==5.4.0
